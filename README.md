@@ -2,7 +2,7 @@
 
 零 ETABS 启动依赖的桌面端本地模型浏览器：后端直接读取磁盘上的 ETABS 模型文件（`.EDB` / `.E2K` 及伴随文件），浏览器页面只访问本机 `127.0.0.1` HTTP 接口，**不启动/不连接 ETABS、不修改模型、不调用求解器**。
 
-> 本仓库是 ETABSViewer 的**绿色版发布仓**，用于在线更新检查与下载分发包；版本号独立于 MCP 套件（`etabs-safe-mcp-dist`，v1.x），本浏览器使用独立版本号（如 `v0.2.1`）。
+> 本仓库是 ETABSViewer 的**绿色版发布仓**，用于在线更新检查与下载分发包；版本号独立于 MCP 套件（`etabs-safe-mcp-dist`，v1.x），本浏览器使用独立版本号（如 `v0.2.2`）。
 
 ---
 
@@ -109,6 +109,6 @@ ETABSViewer 绿色版**不分发 Python 源码**，随包仅包含：
 
 ## 四、版本号与更新源
 
-- 浏览器使用独立版本号（当前 **v0.2.1**），与本仓库 Release 标签 `vX.Y.Z` 一一对应；
+- 浏览器使用独立版本号（当前 **v0.2.2**），与本仓库 Release 标签 `vX.Y.Z` 一一对应；
 - 不沿用 MCP 套件发布仓 `Free-Cloud/etabs-safe-mcp-dist` 的 `v1.x` 版本号；
 - 检查地址：`https://api.github.com/repos/Free-Cloud/etabs-viewer-dist/releases/latest`（只读，无遥测、不上传模型路径）。
